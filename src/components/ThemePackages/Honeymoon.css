@@ -1,0 +1,540 @@
+/* Honeymoon Packages - Romantic Theme with Unique Design */
+
+/* Hero Section Styles */
+.honeymoon-hero-wrapper {
+    position: relative;
+    width: 100%;
+    height: 70vh;
+    overflow: hidden;
+    border-radius: 0 0 50px 50px;
+    box-shadow: 0 15px 40px rgba(219, 112, 147, 0.3);
+}
+
+.honeymoon-hero-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    animation: romanticZoom 25s ease-in-out infinite alternate;
+    filter: brightness(0.9) contrast(1.1);
+}
+
+@keyframes romanticZoom {
+    0% {
+        transform: scale(1);
+    }
+
+    100% {
+        transform: scale(1.15);
+    }
+}
+
+.honeymoon-hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg,
+            rgba(219, 112, 147, 0.8) 0%,
+            rgba(255, 182, 193, 0.6) 50%,
+            rgba(255, 105, 180, 0.7) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.honeymoon-hero-content {
+    text-align: center;
+    color: white;
+    animation: romanticFadeIn 2s ease-out;
+}
+
+@keyframes romanticFadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(40px) scale(0.9);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.honeymoon-hero-title {
+    font-size: 4rem;
+    font-weight: 300;
+    margin-bottom: 1rem;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.4);
+    letter-spacing: 3px;
+    font-family: 'Georgia', serif;
+    position: relative;
+}
+
+.honeymoon-hero-title::before,
+.honeymoon-hero-title::after {
+    content: '❦';
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 2rem;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.honeymoon-hero-title::before {
+    left: -60px;
+}
+
+.honeymoon-hero-title::after {
+    right: -60px;
+}
+
+.honeymoon-hero-subtitle {
+    font-size: 1.3rem;
+    font-weight: 300;
+    margin-bottom: 2rem;
+    font-style: italic;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.honeymoon-hero-btn {
+    background: linear-gradient(45deg, #ff69b4, #ff1493);
+    color: white;
+    border: none;
+    padding: 18px 40px;
+    font-size: 1.1rem;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    box-shadow: 0 8px 25px rgba(255, 105, 180, 0.4);
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    position: relative;
+    overflow: hidden;
+}
+
+.honeymoon-hero-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(45deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    transition: left 0.6s ease;
+}
+
+.honeymoon-hero-btn:hover::before {
+    left: 100%;
+}
+
+.honeymoon-hero-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(255, 105, 180, 0.6);
+}
+
+/* Main Container */
+.honeymoon-main-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #fff0f5 0%, #ffe4e1 100%);
+}
+
+/* Section Header */
+.honeymoon-section-header {
+    text-align: center;
+    margin-bottom: 80px;
+    position: relative;
+}
+
+.honeymoon-section-title {
+    font-size: 3rem;
+    font-weight: 200;
+    color: #8b008b;
+    margin-bottom: 1rem;
+    position: relative;
+    display: inline-block;
+    animation: romanticTitleSlide 1.5s ease-out;
+    font-family: 'Georgia', serif;
+    letter-spacing: 2px;
+}
+
+@keyframes romanticTitleSlide {
+    0% {
+        opacity: 0;
+        transform: translateY(-30px) scale(0.8);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.honeymoon-section-title::before {
+    content: '♡';
+    position: absolute;
+    top: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 2.5rem;
+    color: #ff69b4;
+    animation: heartBeat 2s ease-in-out infinite;
+}
+
+@keyframes heartBeat {
+
+    0%,
+    100% {
+        transform: translateX(-50%) scale(1);
+    }
+
+    50% {
+        transform: translateX(-50%) scale(1.2);
+    }
+}
+
+.honeymoon-section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 120px;
+    height: 3px;
+    background: linear-gradient(45deg, #ff69b4, #ff1493, #ff69b4);
+    border-radius: 2px;
+    animation: romanticLineExpand 1.5s ease-out 0.5s both;
+}
+
+@keyframes romanticLineExpand {
+    0% {
+        width: 0;
+    }
+
+    100% {
+        width: 120px;
+    }
+}
+
+/* Romantic Destinations Grid */
+.honeymoon-romantic-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 60px;
+}
+
+.honeymoon-romantic-card {
+    background: linear-gradient(135deg, #ffffff 0%, #fff0f5 100%);
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(219, 112, 147, 0.2);
+    transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    cursor: pointer;
+    animation: romanticCardFadeIn 1s ease-out backwards;
+    position: relative;
+    border: 2px solid transparent;
+    background-clip: padding-box;
+}
+
+.honeymoon-romantic-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border-radius: 25px;
+    padding: 2px;
+    background: linear-gradient(45deg, #ff69b4, #ff1493, #ff69b4);
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.honeymoon-romantic-card:hover::before {
+    opacity: 1;
+}
+
+.honeymoon-romantic-card:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.honeymoon-romantic-card:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.honeymoon-romantic-card:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+@keyframes romanticCardFadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(40px) scale(0.85) rotateX(10deg);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1) rotateX(0deg);
+    }
+}
+
+.honeymoon-romantic-card:hover {
+    transform: translateY(-20px) scale(1.03);
+    box-shadow: 0 25px 60px rgba(219, 112, 147, 0.4);
+}
+
+/* Romantic Image Container */
+.honeymoon-romantic-image-wrapper {
+    position: relative;
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+}
+
+.honeymoon-romantic-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 0.8s ease;
+    filter: brightness(1.05) saturate(1.1);
+}
+
+.honeymoon-romantic-card:hover .honeymoon-romantic-image {
+    transform: scale(1.15) rotate(2deg);
+    filter: brightness(1.1) saturate(1.2);
+}
+
+.honeymoon-romantic-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg,
+            rgba(255, 105, 180, 0.1) 0%,
+            transparent 50%,
+            rgba(219, 112, 147, 0.1) 100%);
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+.honeymoon-romantic-card:hover .honeymoon-romantic-overlay {
+    opacity: 1;
+}
+
+/* Romantic Destination Info */
+.honeymoon-romantic-details {
+    padding: 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #ffffff 0%, #fff0f5 100%);
+    position: relative;
+}
+
+.honeymoon-romantic-details::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 3px;
+    background: linear-gradient(45deg, #ff69b4, #ff1493);
+    border-radius: 2px;
+}
+
+.honeymoon-romantic-name {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #8b008b;
+    margin-bottom: 6px;
+    transition: all 0.3s ease;
+    font-family: 'Georgia', serif;
+    line-height: 1.3;
+}
+
+.honeymoon-romantic-subtitle {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #db7093;
+    margin-bottom: 10px;
+    font-style: italic;
+}
+
+.honeymoon-romantic-description {
+    font-size: 0.85rem;
+    color: #666;
+    margin-bottom: 15px;
+    line-height: 1.4;
+    font-weight: 400;
+}
+
+.honeymoon-romantic-highlights {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.honeymoon-highlight-tag {
+    background: linear-gradient(45deg, #ffe4e1, #fff0f5);
+    color: #8b008b;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    border: 1px solid #ff69b4;
+    transition: all 0.3s ease;
+}
+
+.honeymoon-highlight-tag:hover {
+    background: linear-gradient(45deg, #ff69b4, #ff1493);
+    color: white;
+    transform: scale(1.05);
+}
+
+.honeymoon-romantic-price {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #ff1493;
+    margin-bottom: 15px;
+    position: relative;
+    display: inline-block;
+    font-family: 'Georgia', serif;
+}
+
+.honeymoon-romantic-price::before {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(45deg, #ff69b4, #ff1493);
+    transition: width 0.4s ease;
+}
+
+.honeymoon-romantic-card:hover .honeymoon-romantic-price::before {
+    width: 100%;
+}
+
+.honeymoon-romantic-btn {
+    background: linear-gradient(45deg, #ff69b4, #ff1493);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 0.8rem;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    box-shadow: 0 6px 20px rgba(255, 105, 180, 0.4);
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    position: relative;
+    overflow: hidden;
+}
+
+.honeymoon-romantic-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(45deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    transition: left 0.6s ease;
+}
+
+.honeymoon-romantic-btn:hover::before {
+    left: 100%;
+}
+
+.honeymoon-romantic-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(255, 105, 180, 0.6);
+}
+
+.honeymoon-romantic-card:hover .honeymoon-romantic-name {
+    color: #ff1493;
+    transform: scale(1.05);
+}
+
+@keyframes romanticBadgeFloat {
+
+    0%,
+    100% {
+        transform: translateY(0) rotate(0deg);
+    }
+
+    25% {
+        transform: translateY(-5px) rotate(1deg);
+    }
+
+    75% {
+        transform: translateY(-3px) rotate(-1deg);
+    }
+
+    50% {
+        transform: translateY(-7px) rotate(0deg);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .honeymoon-hero-title {
+        font-size: 2.5rem;
+    }
+
+    .honeymoon-hero-title::before,
+    .honeymoon-hero-title::after {
+        display: none;
+    }
+
+    .honeymoon-section-title {
+        font-size: 2.2rem;
+    }
+
+    .honeymoon-romantic-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .honeymoon-main-container {
+        padding: 60px 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .honeymoon-hero-title {
+        font-size: 2rem;
+    }
+
+    .honeymoon-hero-subtitle {
+        font-size: 1.1rem;
+    }
+
+    .honeymoon-hero-btn {
+        padding: 15px 30px;
+        font-size: 1rem;
+    }
+
+    .honeymoon-romantic-details {
+        padding: 25px;
+    }
+
+    .honeymoon-romantic-name {
+        font-size: 1.3rem;
+    }
+
+    .honeymoon-romantic-price {
+        font-size: 1.5rem;
+    }
+}

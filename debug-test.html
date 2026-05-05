@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>WhatsApp Test</title>
+</head>
+<body>
+    <h1>WhatsApp Redirect Test</h1>
+    
+    <button onclick="testWhatsApp()">Test WhatsApp Redirect</button>
+    
+    <script>
+        function testWhatsApp() {
+            const phoneNumber = "+919726371206";
+            const testMessage = "NEW TRAVEL INQUIRY\n\nPackage: Test Package\n\nName: Test User\nContact: 9876543210\nDestination: Test Destination\nTravel Date: 2024-06-15\n\nPlease contact the customer ASAP!\nSubmitted: " + new Date().toLocaleString();
+            
+            const whatsappUrl = `https://wa.me/${phoneNumber.replace('+', '')}?text=${encodeURIComponent(testMessage)}`;
+            
+            console.log('Test Message:', testMessage);
+            console.log('WhatsApp URL:', whatsappUrl);
+            
+            window.open(whatsappUrl, '_blank');
+        }
+    </script>
+</body>
+</html>

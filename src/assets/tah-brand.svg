@@ -1,0 +1,14 @@
+<svg width="320" height="92" viewBox="0 0 320 92" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="92" rx="18" fill="white"/>
+  <g transform="translate(18 16)">
+    <path d="M6 46C31 18 54 13 76 28C90 37 105 39 124 22" stroke="#0F766E" stroke-width="6" stroke-linecap="round"/>
+    <path d="M30 58L54 24L76 58H30Z" fill="#0F766E"/>
+    <path d="M58 58L86 18L116 58H58Z" fill="#1E3A5F"/>
+    <path d="M70 58L86 36L102 58H70Z" fill="white" opacity="0.9"/>
+    <circle cx="126" cy="20" r="5" fill="#14B8A6"/>
+    <path d="M132 17L146 10L143 18L154 22L142 25L137 36L134 24L122 22L132 17Z" fill="#1E3A5F"/>
+  </g>
+  <text x="166" y="39" fill="#12324A" font-family="Segoe UI, Arial, sans-serif" font-size="31" font-weight="800" letter-spacing="2">TAH</text>
+  <text x="166" y="62" fill="#0F766E" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="1.5">HOLIDAYS</text>
+  <text x="166" y="78" fill="#64748B" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600" letter-spacing="2">DISCOVER EXPLORE EXPERIENCE</text>
+</svg>

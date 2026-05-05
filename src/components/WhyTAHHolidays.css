@@ -1,0 +1,285 @@
+.why-tah-holidays {
+    padding: 60px 20px;
+    background: white;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 50px;
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 3px;
+    background: linear-gradient(90deg, #FFD700, #FFA500);
+    border-radius: 2px;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+    align-items: center;
+}
+
+.stat-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    border-radius: 12px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.stat-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.stat-icon {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.google-icon {
+    background: #4285F4;
+    color: white;
+}
+
+.customers-icon {
+    background: #34A853;
+    color: white;
+}
+
+.award-icon {
+    background: #FBBC04;
+    color: white;
+}
+
+.service-icon {
+    background: #EA4335;
+    color: white;
+}
+
+.service-badge {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background: white;
+    color: #EA4335;
+    font-size: 0.7rem;
+    font-weight: bold;
+    padding: 2px 6px;
+    border-radius: 10px;
+    border: 2px solid #EA4335;
+}
+
+.experience-icon {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    flex-direction: column;
+    font-weight: bold;
+}
+
+.experience-number {
+    font-size: 1.5rem;
+    line-height: 1;
+}
+
+.experience-text {
+    font-size: 0.6rem;
+    line-height: 1;
+}
+
+.stat-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.rating {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+
+.stars {
+    color: #FFD700;
+    font-size: 1.2rem;
+    letter-spacing: 2px;
+}
+
+.rating-number {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #333;
+}
+
+.stat-number {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #333;
+    margin: 0 0 8px 0;
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    color: #666;
+    margin: 0;
+    font-weight: 500;
+}
+
+@media (max-width: 768px) {
+    .why-tah-holidays {
+        padding: 40px 15px;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+        margin-bottom: 30px;
+    }
+    
+    .stats-grid {
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 30px;
+    }
+    
+    .stat-icon {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .stat-number {
+        font-size: 1.5rem;
+    }
+    
+    .rating-number {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .why-tah-holidays {
+        padding: 30px 15px;
+    }
+    
+    .section-title {
+        font-size: 1.5rem;
+        margin-bottom: 20px;
+    }
+    
+    .stats-grid {
+        display: flex;
+        grid-template-columns: none;
+        gap: 15px;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        padding: 10px 0;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: thin;
+        scrollbar-color: #ddd #f5f5f5;
+    }
+    
+    .stats-grid::-webkit-scrollbar {
+        height: 6px;
+    }
+    
+    .stats-grid::-webkit-scrollbar-track {
+        background: #f5f5f5;
+        border-radius: 3px;
+    }
+    
+    .stats-grid::-webkit-scrollbar-thumb {
+        background: #ddd;
+        border-radius: 3px;
+    }
+    
+    .stat-item {
+        flex: 0 0 auto;
+        width: 140px;
+        flex-direction: column;
+        text-align: center;
+        justify-content: center;
+        gap: 10px;
+        padding: 15px 10px;
+        scroll-snap-align: start;
+        border: 1px solid #f0f0f0;
+        background: white;
+    }
+    
+    .stat-icon {
+        width: 40px;
+        height: 40px;
+        margin-bottom: 8px;
+    }
+    
+    .stat-icon svg {
+        width: 18px;
+        height: 18px;
+    }
+    
+    .experience-number {
+        font-size: 1.2rem;
+    }
+    
+    .experience-text {
+        font-size: 0.5rem;
+    }
+    
+    .service-badge {
+        font-size: 0.6rem;
+        padding: 1px 4px;
+        top: -6px;
+        right: -6px;
+    }
+    
+    .stat-content {
+        align-items: center;
+    }
+    
+    .rating {
+        gap: 5px;
+        margin-bottom: 5px;
+    }
+    
+    .stars {
+        font-size: 0.9rem;
+        letter-spacing: 1px;
+    }
+    
+    .rating-number {
+        font-size: 1rem;
+    }
+    
+    .stat-number {
+        font-size: 1.1rem;
+        margin: 0 0 5px 0;
+    }
+    
+    .stat-label {
+        font-size: 0.75rem;
+        line-height: 1.2;
+    }
+}

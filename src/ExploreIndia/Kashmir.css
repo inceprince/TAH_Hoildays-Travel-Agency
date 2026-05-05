@@ -1,0 +1,326 @@
+.kashmir {
+  font-family: 'Arial', sans-serif;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Hero Section */
+.kashmir-hero-section {
+  position: relative;
+  height: 50vh;
+  min-height: 300px;
+  overflow: hidden;
+}
+
+.kashmir-hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.kashmir-hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.kashmir-hero-content {
+  color: white;
+  max-width: 600px;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.kashmir-hero-title {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.kashmir-hero-subtitle {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.kashmir-hero-inquiry-btn {
+  background: linear-gradient(45deg, #27ae60, #2ecc71);
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(46, 204, 113, 0.3);
+}
+
+.kashmir-hero-inquiry-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(46, 204, 113, 0.4);
+}
+
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Section Title */
+.kashmir-section-title {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin: 3rem 0 2rem;
+  color: #2c3e50;
+  position: relative;
+}
+
+.kashmir-section-title::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 3px;
+  background: linear-gradient(45deg, #27ae60, #2ecc71);
+}
+
+/* Packages Grid */
+.kashmir-packages-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 4rem;
+}
+
+.kashmir-package-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.kashmir-package-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.kashmir-package-image {
+  height: 200px;
+  overflow: hidden;
+}
+
+.kashmir-package-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.kashmir-package-card:hover .kashmir-package-image img {
+  transform: scale(1.05);
+}
+
+.kashmir-package-content {
+  padding: 1.5rem;
+}
+
+.kashmir-package-header {
+  margin-bottom: 1rem;
+}
+
+.kashmir-package-title {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+}
+
+.kashmir-package-duration {
+  display: flex;
+  align-items: center;
+  color: #7f8c8d;
+  font-size: 0.9rem;
+}
+
+.kashmir-package-duration .kashmir-icon {
+  width: 16px;
+  height: 16px;
+  margin-right: 5px;
+}
+
+.kashmir-package-features {
+  margin-bottom: 1.5rem;
+}
+
+.kashmir-feature {
+  display: flex;
+  align-items: center;
+  color: #27ae60;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+.kashmir-feature .kashmir-icon {
+  width: 16px;
+  height: 16px;
+  margin-right: 5px;
+}
+
+.kashmir-package-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 1rem;
+  border-top: 1px solid #ecf0f1;
+}
+
+.kashmir-package-price {
+  display: flex;
+  flex-direction: column;
+}
+
+.kashmir-price {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #e74c3c;
+}
+
+.kashmir-onwards {
+  font-size: 0.8rem;
+  color: #7f8c8d;
+}
+
+.kashmir-book-now-btn {
+  background: linear-gradient(45deg, #3498db, #2980b9);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: bold;
+}
+
+.kashmir-book-now-btn:hover {
+  background: linear-gradient(45deg, #2980b9, #21618c);
+  transform: translateY(-1px);
+}
+
+/* Things to Do Grid */
+.kashmir-things-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 4rem;
+}
+
+.kashmir-thing-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.kashmir-thing-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.kashmir-thing-image {
+  height: 180px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.kashmir-thing-content {
+  padding: 1rem;
+}
+
+.kashmir-thing-title {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #2c3e50;
+  text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .kashmir-packages-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .kashmir-hero-title {
+    font-size: 2rem;
+  }
+
+  .kashmir-hero-subtitle {
+    font-size: 1.2rem;
+  }
+
+  .kashmir-section-title {
+    font-size: 2rem;
+  }
+
+  .kashmir-packages-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+
+  .kashmir-things-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+
+  .kashmir-package-footer {
+    flex-direction: column;
+    gap: 1rem;
+    align-items: stretch;
+  }
+
+  .kashmir-book-now-btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .kashmir-hero-content {
+    padding: 0 15px;
+  }
+
+  .container {
+    padding: 0 15px;
+  }
+
+  .kashmir-package-content {
+    padding: 1rem;
+  }
+
+  .kashmir-packages-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .kashmir-things-grid {
+    grid-template-columns: 1fr;
+  }
+}
